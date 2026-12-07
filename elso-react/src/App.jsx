@@ -75,12 +75,47 @@
 // }
 
 
-import {Status} from './components/UserStatus'
+// import {Status} from './components/UserStatus'
 
-export default function App({status}){
+// export default function App({status}){
+//   return(
+//     <>
+//        <Status status={true}></Status>
+//     </>
+//   )
+// }
+
+
+// import {Student} from './components/Student'
+
+// export default function App(){
+//     return(
+//       <>
+//         <Student present={false} name={"Kiss Péter"}></Student>
+//         <Student present={true} name={"Kiss Péter"}></Student>
+//       </>
+//     )
+// }
+
+// import {AdminPanel} from './components/AdminPanel'
+
+// export default function App(){
+//   return(
+//     <>
+//         <AdminPanel isAdmin={false}></AdminPanel>
+//         <AdminPanel isAdmin={true}></AdminPanel>
+//     </>
+//   )
+// }
+
+import {Agecheck} from './components/Agecheck'  
+import {Login} from './components/Login'
+import {StudentCard} from './components/StudentCard'
+
+export default function App(){
   return(
     <>
-       <Status status={true}></Status>
+    
     </>
   )
 }

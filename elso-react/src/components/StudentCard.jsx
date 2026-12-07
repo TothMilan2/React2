@@ -1,11 +1,8 @@
-export function StudentCard()
+export function StudentCard({name,github})
 {
   return(
   <>
-    <p>Tóth Milán</p>
-    <p>Évfolyam: 13</p>
-    <p>Kedvenc programozási nyelv: JavaScript</p>
-    <p>Hobbi: igen</p>
+    <h1>{github ? `Github: ${name}` : "Nincs Github profil"}</h1>
   </>
   )
 } 
